@@ -1,0 +1,320 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: sans-serif; */
+}
+
+.container {
+    width: 100%;
+    height: 100dvh;
+    background-color: #74C69D;
+    padding: 20px 50px;
+}
+
+
+nav {
+    width: 1180px;
+    height: 80px;
+    /* border: solid red 2px; */
+    display: flex;
+    align-items: center;
+}
+
+nav img {
+    display: flex;
+    align-items: center;
+    /* justify-self: center; */
+    width: 200px;
+    height: 50px;
+    /* border: 2px solid red; */
+    margin-left: 20px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-left: 650px;
+}
+
+.navbar p {
+    color: white;
+    font-size: 20px;
+}
+
+.section {
+    width: 100%;
+    height: 70dvh;
+    /* border: 2px solid red; */
+    margin-top: 30px;
+    display: flex;
+}
+
+.section h1 {
+    color: white;
+    font-size: 35px;
+    /* border: 2px solid red; */
+    width: 350px;
+    height: 100px;
+    line-height: 45px;
+    margin-top: 20px;
+}
+
+.section .WELCOME1 {
+    color: white;
+    font-size: 25px;
+    font-family: sans-serif;
+    font-weight: 700;
+}
+
+.section p {
+    margin-top: 10px;
+    width: 350px;
+    /* border: 2px solid red; */
+    font-family: sans-serif;
+    color: #DCF1E7;
+}
+
+.section button {
+    margin-top: 40px;
+    width: 150px;
+    height: 43px;
+    border-radius: 5px;
+    border: none;
+    font-size: 20px;
+}
+
+
+.right {
+    /* border: 2px solid red; */
+    margin-left: 180px;
+}
+
+.section1 {
+    width: 100%;
+    height: 50dvh;
+    /* border: 2px solid red; */
+    margin-top: 80px;
+    text-align: center;
+    line-height: 35px;
+}
+
+.section1 .p1 {
+    color: #74C69D;
+    font-weight: 700;
+    font-size: 25px;
+    font-family: sans-serif;
+}
+
+.section1 .p11 {
+    font-family: sans-serif;
+    /* border: 2px solid red; */
+    width: 400px;
+    text-align: center;
+    margin-left: 350px;
+    font-size: 20px;
+}
+
+.rasmlar {
+    /* border: 2px solid red; */
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+    margin-left: 45px;
+}
+
+.rasmlar img {
+    width: 140px;
+    height: 38px;
+    display: flex;
+    gap: 20px;
+}
+
+.section1 button {
+    margin-top: 40px;
+    width: 150px;
+    height: 43px;
+    border-radius: 5px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+}
+
+.section2 {
+    /* border: 2px solid red; */
+    margin-top: 50px;
+    width: 100%;
+    height: 130dvh;
+}
+
+.section2 .left1 {
+    width: 100%;
+    height: 65dvh;
+    /* border: 2px solid black; */
+    display: flex;
+}
+
+.section2 .left1 .lw1 img {
+    width: 90%;
+}
+
+.section2 .left1 .lw2 {
+    /* border: 2px solid red; */
+    width: 420px;
+    margin-left: 80px;
+}
+
+.lw2 h1 {
+    width: 350px;
+    margin-top: 100px;
+    line-height: 40px;
+}
+
+
+.lw2 p {
+    color: #909294;
+    margin-top: 20px;
+}
+
+.section2 .lw2 button {
+    margin-top: 40px;
+    width: 150px;
+    height: 43px;
+    border-radius: 5px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+}
+
+/* //////////////////////////////////////// */
+.section2 .right1 {
+    width: 100%;
+    height: 65dvh;
+    /* border: 2px solid black; */
+    display: flex;
+    margin-top: 50px;
+}
+
+.section2 .right1 .lw4 img {
+    width: 60%;
+    /* border: 2px solid red; */
+    margin-left: 200px;
+}
+
+.section2 .right1 .lw3 {
+    /* border: 2px solid red; */
+    width: 420px;
+    margin-left: 80px;
+}
+
+.lw3 h1 {
+    width: 350px;
+    margin-top: 100px;
+    line-height: 40px;
+}
+
+.lw3 p {
+    color: #909294;
+    margin-top: 20px;
+}
+
+.section2 .lw3 button {
+    margin-top: 40px;
+    width: 150px;
+    height: 43px;
+    border-radius: 5px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+}
+
+
+.section3 {
+    width: 100%;
+    height: 100dvh;
+    /* border: 2px solid red; */
+    margin-top: 160px;
+    text-align: center;
+}
+
+.section3 .WELCOME2 {
+    color: #74C69D;
+    font-weight: 700;
+    font-size: 20px;
+    font-family: sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 10px;
+}
+
+.section3 .text h1 {
+    margin-top: 15px;
+}
+
+.section3 .text .p12 {
+    width: 300px;
+    margin-top: 13px;
+    line-height: 30px;
+    text-align: center;
+    /* border: 2px solid red; */
+    margin-left: 430px;
+    font-family: sans-serif;
+}
+
+.section3 .boxs {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* border: 2px solid red; */
+}
+
+.section3 .box img {
+    margin-top: 20px;
+}
+
+.section3 .boxs .box {
+    width: 240px;
+    height: 300px;
+    border: 2px solid black;
+    border-radius: 5px;
+    box-shadow: 0 0 3px 3px #CECECE;
+    margin-top: 35px;
+}
+.section3 .box h2 {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+.section3 .box p {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    margin-top: 15px;
+    margin-left: 20px;
+    color: #595C5F;
+}
+
+.section3 button {
+    margin-top: 40px;
+    width: 150px;
+    height: 43px;
+    border-radius: 5px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+}
+
+.section3 button {
+    
+}
